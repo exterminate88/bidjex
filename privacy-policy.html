@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for AutoReject Cookies Chrome Extension" />
+  <title>Privacy Policy — AutoReject Cookies</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --border: #e2e8f0;
+      --text: #1a202c;
+      --muted: #64748b;
+      --accent: #10b981;
+      --accent-light: #d1fae5;
+      --link: #2563eb;
+      --warn-bg: #fefce8;
+      --warn-border: #fde047;
+      --max-w: 820px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    /* ── Header ── */
+    .site-header {
+      background: var(--text);
+      color: #fff;
+      padding: 2rem 1.5rem;
+    }
+    .site-header .inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .site-header .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    .site-header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .site-header .meta {
+      margin-top: 0.6rem;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+    .site-header .meta span + span::before {
+      content: " · ";
+    }
+
+    /* ── Layout ── */
+    .page-body {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* ── TOC ── */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .toc h2 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .toc ol {
+      padding-left: 1.25rem;
+    }
+    .toc li {
+      font-size: 0.92rem;
+      margin-bottom: 0.3rem;
+    }
+    .toc a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    .toc a:hover { text-decoration: underline; }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 2.75rem;
+      scroll-margin-top: 1rem;
+    }
+    h2.section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text);
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    h2.section-title .num {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      min-width: 1.6rem;
+      height: 1.6rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+    }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin: 1.5rem 0 0.6rem;
+      color: var(--text);
+    }
+    p {
+      margin-bottom: 0.85rem;
+    }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--link); }
+
+    /* ── Tables ── */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    thead tr {
+      background: var(--text);
+      color: #fff;
+    }
+    thead th {
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    tbody tr:nth-child(even) { background: var(--surface); }
+    tbody tr:hover { background: var(--accent-light); }
+    td {
+      padding: 0.6rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.82em;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      padding: 0.1em 0.4em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* ── Callout boxes ── */
+    .callout {
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+      font-size: 0.93rem;
+    }
+    .callout.green {
+      background: var(--accent-light);
+      border-left: 4px solid var(--accent);
+    }
+    .callout.yellow {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+    }
+    .callout strong { display: block; margin-bottom: 0.3rem; }
+
+    /* ── "Do NOT collect" list ── */
+    ul.no-collect {
+      list-style: none;
+      padding: 0;
+    }
+    ul.no-collect li {
+      padding: 0.4rem 0 0.4rem 1.75rem;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+    ul.no-collect li:last-child { border-bottom: none; }
+    ul.no-collect li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      color: #ef4444;
+      font-weight: 700;
+      font-size: 0.85rem;
+      top: 0.45rem;
+    }
+
+    /* ── Rights lists ── */
+    ul.rights {
+      padding-left: 1.25rem;
+    }
+    ul.rights li {
+      margin-bottom: 0.5rem;
+      font-size: 0.93rem;
+    }
+
+    /* ── Placeholder highlight ── */
+    .ph {
+      background: #fef9c3;
+      border: 1px dashed #f59e0b;
+      padding: 0.05em 0.35em;
+      border-radius: 4px;
+      font-weight: 600;
+      color: #92400e;
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .site-header h1 { font-size: 1.5rem; }
+      h2.section-title { font-size: 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ HEADER -->
+<header class="site-header">
+  <div class="inner">
+    <div class="badge">&#128274; Privacy Policy</div>
+    <h1>AutoReject Cookies</h1>
+    <div class="meta">
+      <span>Effective Date: <strong id="eff-date">May 3, 2026</strong></span>
+      <span>Last Updated: <strong id="upd-date">May 3, 2026</strong></span>
+      <span>Version 1.0</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════════ BODY -->
+<main class="page-body">
+
+  <!-- Table of Contents -->
+  <nav class="toc" aria-label="Table of Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#s1">Introduction</a></li>
+      <li><a href="#s2">Information We Collect</a></li>
+      <li><a href="#s3">Information We Do NOT Collect</a></li>
+      <li><a href="#s4">How We Use Information</a></li>
+      <li><a href="#s5">Data Storage and Security</a></li>
+      <li><a href="#s6">Data Sharing and Third Parties</a></li>
+      <li><a href="#s7">Permissions Justification</a></li>
+      <li><a href="#s8">Your Rights (GDPR &amp; CCPA)</a></li>
+      <li><a href="#s9">Children's Privacy</a></li>
+      <li><a href="#s10">International Data Transfers</a></li>
+      <li><a href="#s11">Data Retention</a></li>
+      <li><a href="#s12">Changes to This Policy</a></li>
+      <li><a href="#s13">Contact Information</a></li>
+    </ol>
+  </nav>
+
+  <!-- ─── 1. Introduction ─── -->
+  <section id="s1">
+    <h2 class="section-title"><span class="num">1</span> Introduction</h2>
+    <p>
+      AutoReject Cookies ("the Extension", "we", "our") is a Chrome browser extension developed by
+      <strong>Bidjex</strong>.
+      It automatically rejects cookie consent banners on websites, blocks ads and algorithmic content
+      (Shorts, Reels, sponsored posts) on YouTube, Instagram, and Facebook, and includes a
+      video-detection utility.
+    </p>
+    <p>
+      This Privacy Policy explains exactly what data the Extension accesses, what it stores locally on your
+      device, what — if anything — it sends to external servers, and what it does not do.
+      Every statement in this document is grounded in the Extension's source code.
+    </p>
+    <p>
+      <strong>Developer contact:</strong> <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a>
+    </p>
+  </section>
+
+  <!-- ─── 2. Information We Collect ─── -->
+  <section id="s2">
+    <h2 class="section-title"><span class="num">2</span> Information We Collect</h2>
+
+    <h3>2.1 Data Stored Locally on Your Device</h3>
+    <p>
+      All data below is stored exclusively in Chrome's <code>chrome.storage.local</code> or
+      <code>chrome.storage.sync</code> APIs on <strong>your own device</strong>. It is never
+      transmitted to our servers during normal operation.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Storage Key(s)</th><th>What It Is</th><th>Why It Is Stored</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>enabled</code>, <code>debugMode</code></td>
+            <td>Boolean on/off toggles</td>
+            <td>Remember your global enable/disable preference and debug mode</td>
+          </tr>
+          <tr>
+            <td><code>whitelistedSites</code></td>
+            <td>List of domain names you excluded</td>
+            <td>Allow the extension to skip those sites on your request</td>
+          </tr>
+          <tr>
+            <td><code>stats</code> (<code>rejected</code>, <code>shorts</code>, <code>reels</code>, <code>hidden</code>, <code>videos</code>)</td>
+            <td>Integer counters</td>
+            <td>Display the action counter in the popup and badge</td>
+          </tr>
+          <tr>
+            <td><code>youtubeEnabled</code>, <code>instagramEnabled</code>, <code>cookiesEnabled</code></td>
+            <td>Boolean feature toggles (sync storage)</td>
+            <td>Sync your per-feature preferences across your own Chrome profile</td>
+          </tr>
+          <tr>
+            <td><code>ytAdBlockEnabled</code>, <code>ytAdBlockSafeMode</code></td>
+            <td>Boolean toggles</td>
+            <td>Remember your YouTube ad-blocker mode</td>
+          </tr>
+          <tr>
+            <td><code>fb_blocker_settings</code></td>
+            <td>Object of boolean flags for individual Facebook filters</td>
+            <td>Remember which Facebook content types you want filtered</td>
+          </tr>
+          <tr>
+            <td><code>fb_stats</code></td>
+            <td>Integer counters (ads, reels, suggested)</td>
+            <td>Display Facebook-specific statistics in the popup</td>
+          </tr>
+          <tr>
+            <td><code>theme</code></td>
+            <td><code>"light"</code> or <code>"dark"</code> string</td>
+            <td>Remember your preferred UI theme</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>No account, identity, or authentication data is stored.</p>
+
+    <h3>2.2 Data Processed Transiently in Memory (Never Stored or Transmitted)</h3>
+    <p>The following data is used in memory during operation and is <strong>never</strong> written to storage or sent anywhere:</p>
+    <ul style="padding-left:1.25rem; font-size:0.93rem;">
+      <li style="margin-bottom:0.55rem">
+        <strong>Page DOM content</strong> — read locally to detect and dismiss cookie banners.
+        Page content is never recorded or transmitted.
+      </li>
+      <li style="margin-bottom:0.55rem">
+        <strong>Video/audio URLs detected on pages</strong> — identified by inspecting HTTP response
+        headers (<code>Content-Type</code>, <code>Content-Length</code>) and DOM elements
+        (<code>&lt;video src&gt;</code>, <code>&lt;a href&gt;</code>). Held in memory per tab;
+        discarded when the tab closes or navigates. Shown to you in the popup so you can download a
+        file; never sent to our servers.
+      </li>
+      <li style="margin-bottom:0.55rem">
+        <strong>Current tab URL / hostname</strong> — read to check the whitelist and pre-fill the
+        bug report site field. Not stored beyond the extension's in-memory state for that session.
+      </li>
+      <li>
+        <strong>HTTP response headers</strong> — inspected by <code>chrome.webRequest</code> to
+        identify video files. Header values are not logged or stored.
+      </li>
+    </ul>
+
+    <h3>2.3 Data You Voluntarily Submit (Bug Reports)</h3>
+    <p>
+      If you choose to submit a bug report via the in-extension form, the following data is sent to
+      our Cloudflare Worker proxy at
+      <code>https://bug-report-proxy.supsupq.workers.dev</code>:
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Field</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td><code>email</code></td><td>Typed by you into the bug report form</td></tr>
+          <tr><td><code>siteUrl</code></td><td>URL of the affected site (pre-filled, editable by you)</td></tr>
+          <tr><td><code>description</code></td><td>Typed by you into the bug report form</td></tr>
+          <tr><td><code>extensionName</code></td><td>Hardcoded string <code>"AutoReject Cookie"</code></td></tr>
+          <tr><td><code>timestamp</code></td><td>ISO 8601 timestamp generated at submission time</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout yellow">
+      <strong>What is NOT included in bug reports</strong>
+      No browser fingerprint, <code>navigator.userAgent</code>, page content, or any data beyond what
+      you explicitly type. Your IP address reaches Cloudflare's infrastructure as part of standard
+      HTTP but is not logged or stored by us.
+    </div>
+    <p>
+      The Cloudflare Worker forwards reports to a private Discord channel for developer review.
+      Bug reports are used solely for fixing reported issues. Submission is rate-limited to
+      3 reports per browser session.
+    </p>
+  </section>
+
+  <!-- ─── 3. Do NOT Collect ─── -->
+  <section id="s3">
+    <h2 class="section-title"><span class="num">3</span> Information We Do NOT Collect</h2>
+    <ul class="no-collect">
+      <li>We do <strong>not collect browsing history.</strong> The Extension reads page content transiently; it does not record or transmit which URLs you visit.</li>
+      <li>We do <strong>not use analytics</strong> — no Google Analytics, Mixpanel, Amplitude, Segment, or similar.</li>
+      <li>We do <strong>not use crash / error reporting services</strong> — no Sentry, Bugsnag, or similar.</li>
+      <li>We do <strong>not track you across websites.</strong></li>
+      <li>We do <strong>not build profiles</strong> about you or your behavior.</li>
+      <li>We do <strong>not sell, share, or rent your data</strong> to any third party for commercial purposes.</li>
+      <li>We do <strong>not transmit the content of pages you visit.</strong> Cookie banners are dismissed entirely locally.</li>
+      <li>We do <strong>not access passwords, payment information, form inputs, or sensitive personal data.</strong></li>
+      <li>We do <strong>not use remote code execution.</strong> All scripts are bundled within the Extension package. The only remote network requests in normal operation are fetching a JSON rules file and (optionally) submitting a bug report you initiate.</li>
+    </ul>
+  </section>
+
+  <!-- ─── 4. How We Use Information ─── -->
+  <section id="s4">
+    <h2 class="section-title"><span class="num">4</span> How We Use Information</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Purpose</th><th>Data Used</th><th>Legal Basis (GDPR)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Remembering your settings</td>
+            <td>Locally stored preferences</td>
+            <td>Legitimate interest — necessary for the Extension to function as you configured</td>
+          </tr>
+          <tr>
+            <td>Detecting and rejecting cookie banners</td>
+            <td>Transient DOM access; locally cached CMP rules</td>
+            <td>Legitimate interest — core functionality you installed the Extension for</td>
+          </tr>
+          <tr>
+            <td>Blocking ads / Shorts / Reels on YouTube, Instagram, Facebook</td>
+            <td>Transient DOM access; local feature flags</td>
+            <td>Legitimate interest — core functionality you installed the Extension for</td>
+          </tr>
+          <tr>
+            <td>Displaying detected video URLs to you</td>
+            <td>Transient in-memory video list</td>
+            <td>Legitimate interest — core functionality you installed the Extension for</td>
+          </tr>
+          <tr>
+            <td>Fetching updated CMP detection rules</td>
+            <td>
+              GET request to <code>https://cmp-rules-api.supsupq.workers.dev/rules</code> —
+              no personal data sent (only static header <code>X-Client-ID: autoreject-cookies</code>)
+            </td>
+            <td>Legitimate interest — keeping cookie-banner rules current</td>
+          </tr>
+          <tr>
+            <td>Processing bug reports</td>
+            <td>Email, site URL, description you typed</td>
+            <td>Consent — you voluntarily fill in and submit the form</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 5. Data Storage and Security ─── -->
+  <section id="s5">
+    <h2 class="section-title"><span class="num">5</span> Data Storage and Security</h2>
+
+    <h3>5.1 Local Storage</h3>
+    <p>
+      All preferences and statistics are stored in Chrome's built-in
+      <code>chrome.storage.local</code> and <code>chrome.storage.sync</code> APIs on your device.
+      In the case of <code>sync</code>, Chrome synchronises this data across your own Chrome
+      profile via your Google account. We have no access to this data.
+    </p>
+
+    <h3>5.2 External Server Endpoints</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Endpoint</th><th>Purpose</th><th>Data Sent</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><code>https://cmp-rules-api.supsupq.workers.dev/rules</code></td>
+            <td>Fetch latest CMP detection rules (JSON)</td>
+            <td>None — GET request with static <code>X-Client-ID</code> header only</td>
+          </tr>
+          <tr>
+            <td><code>https://bug-report-proxy.supsupq.workers.dev</code></td>
+            <td>Receive bug reports from the in-extension form</td>
+            <td>Only data you typed into the bug report form (see §2.3)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Both endpoints are operated via <strong>Cloudflare Workers</strong> (Cloudflare, Inc., US).
+      Cloudflare processes network traffic as a data processor and applies its own privacy practices —
+      see <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.
+    </p>
+
+    <h3>5.3 Security Measures</h3>
+    <ul style="padding-left:1.25rem; font-size:0.93rem;">
+      <li style="margin-bottom:0.45rem">No credentials, API keys, or webhook URLs are exposed in the Extension's source code. Sensitive routing is handled server-side in the Cloudflare Worker.</li>
+      <li style="margin-bottom:0.45rem">The Extension's Content Security Policy (<code>script-src 'self'; object-src 'none'</code>) prevents execution of any remotely loaded script.</li>
+      <li style="margin-bottom:0.45rem">All user input in the bug report form is sanitized before transmission (HTML/script characters stripped, length limits enforced).</li>
+      <li>Bug report submissions are rate-limited to a maximum of 3 per browser session.</li>
+    </ul>
+  </section>
+
+  <!-- ─── 6. Data Sharing ─── -->
+  <section id="s6">
+    <h2 class="section-title"><span class="num">6</span> Data Sharing and Third Parties</h2>
+    <div class="callout green">
+      <strong>We do not sell your data.</strong>
+      We do not share personal information with advertisers, data brokers, analytics providers,
+      or any other third parties beyond what is described in the table below.
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Party</th><th>What Is Shared</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Cloudflare, Inc.</td>
+            <td>Network traffic to our two Worker endpoints</td>
+            <td>Infrastructure provider; acts as a data processor under a data processing agreement</td>
+          </tr>
+          <tr>
+            <td>Private Discord server (developer-controlled)</td>
+            <td>Contents of submitted bug reports only</td>
+            <td>Bug reports forwarded by the Cloudflare Worker for developer review</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 7. Permissions Justification ─── -->
+  <section id="s7">
+    <h2 class="section-title"><span class="num">7</span> Permissions Justification</h2>
+    <p>Chrome Web Store policy requires a justification for every permission. Here is the complete list declared in <code>manifest.json</code>:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>Why It Is Required</th></tr></thead>
+        <tbody>
+          <tr><td><code>storage</code></td><td>Store your settings and action statistics locally on your device</td></tr>
+          <tr><td><code>unlimitedStorage</code></td><td>Store an expanded set of CMP detection rules without hitting default storage quotas</td></tr>
+          <tr><td><code>activeTab</code></td><td>Read the hostname of the active tab to check your whitelist and pre-fill the bug report form</td></tr>
+          <tr><td><code>scripting</code></td><td>Inject the CMP API layer and YouTube/Facebook blocking scripts into page context</td></tr>
+          <tr><td><code>webRequest</code></td><td>Inspect HTTP response headers to detect video/audio files for the video downloader</td></tr>
+          <tr><td><code>downloads</code></td><td>Trigger browser downloads of video files detected on pages</td></tr>
+          <tr><td><code>tabs</code></td><td>Query open tabs to broadcast settings changes; read current tab URL</td></tr>
+          <tr><td><code>declarativeNetRequest</code></td><td>Block YouTube ad network request URLs via declarative rules — without reading page content</td></tr>
+          <tr><td><code>webNavigation</code></td><td>Detect page navigation to clear the per-tab video list on navigation</td></tr>
+          <tr><td>Host: <code>https://bug-report-proxy.supsupq.workers.dev/*</code></td><td>Send bug reports to the Cloudflare Worker proxy</td></tr>
+          <tr><td>Host: <code>https://cmp-rules-api.supsupq.workers.dev/*</code></td><td>Fetch updated CMP detection rules</td></tr>
+          <tr><td>Host: YouTube, Instagram, Facebook</td><td>Run site-specific content scripts for ad/shorts/reels blocking on those platforms</td></tr>
+          <tr><td>Host: <code>https://*/*</code>, <code>http://*/*</code></td><td>Run the cookie-banner detection content script on any website</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 8. Your Rights ─── -->
+  <section id="s8">
+    <h2 class="section-title"><span class="num">8</span> Your Rights</h2>
+
+    <h3>8.1 GDPR — EU / EEA Residents</h3>
+    <p>
+      If you are located in the European Union or European Economic Area, the General Data Protection
+      Regulation (GDPR) grants you the following rights:
+    </p>
+    <ul class="rights">
+      <li><strong>Right of access (Art. 15)</strong> — Request a copy of any personal data we hold about you. In practice, the only personal data we hold is in submitted bug reports.</li>
+      <li><strong>Right to rectification (Art. 16)</strong> — Request correction of inaccurate personal data.</li>
+      <li><strong>Right to erasure (Art. 17)</strong> — Request deletion of your data. To delete all local extension data, uninstall the Extension (Chrome removes all extension storage on uninstall).</li>
+      <li><strong>Right to restriction of processing (Art. 18)</strong> — Request that we restrict processing of your personal data.</li>
+      <li><strong>Right to data portability (Art. 20)</strong> — Request your data in a structured, machine-readable format.</li>
+      <li><strong>Right to object (Art. 21)</strong> — Object to processing based on legitimate interest.</li>
+      <li><strong>Right to withdraw consent</strong> — If you have submitted a bug report, contact us to request its deletion.</li>
+    </ul>
+    <p>
+      <strong>Legal basis for processing:</strong> All processing described in this policy is based on either
+      (a) <em>legitimate interest</em> — core extension functionality you actively installed and configured — or
+      (b) <em>consent</em> — voluntary bug report submission.
+      No processing is based on a contract or legal obligation.
+    </p>
+    <p>
+      <strong>Controller / DPO contact:</strong> <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a> —
+      we respond within <strong>30 days</strong>.
+    </p>
+    <p>
+      You also have the right to lodge a complaint with your local supervisory authority.
+      List of EU authorities:
+      <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank" rel="noopener">edpb.europa.eu</a>.
+    </p>
+
+    <h3>8.2 CCPA / CPRA — California Residents</h3>
+    <p>
+      If you are a California resident, the California Consumer Privacy Act (CCPA) as amended by
+      the CPRA grants you the following rights:
+    </p>
+    <ul class="rights">
+      <li><strong>Right to know</strong> — Know what categories of personal information we collect and how it is used. See Sections 2 and 4.</li>
+      <li><strong>Right to delete</strong> — Request deletion of personal information we have collected. Contact us at <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a>.</li>
+      <li><strong>Right to correct</strong> — Request correction of inaccurate personal information.</li>
+      <li><strong>Right to opt-out of sale or sharing</strong> — We do not sell or share your personal information for cross-context behavioral advertising or any commercial purpose. No opt-out mechanism is required because no sale or sharing occurs.</li>
+      <li><strong>Right to non-discrimination</strong> — We will not discriminate against you for exercising any of these rights.</li>
+    </ul>
+
+    <div class="callout green" style="margin-top:1rem">
+      <strong>"Do Not Sell or Share My Personal Information"</strong>
+      We do not sell or share personal information. No opt-out is needed.
+    </div>
+
+    <h3>CCPA Categories of Personal Information Collected</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>CCPA Category</th><th>Collected?</th><th>Details</th></tr></thead>
+        <tbody>
+          <tr><td>Identifiers (name, email, IP)</td><td>Only if you submit a bug report</td><td>Email address you provide voluntarily</td></tr>
+          <tr><td>Internet / network activity (browsing history, search history)</td><td><strong>No</strong></td><td>—</td></tr>
+          <tr><td>Geolocation data</td><td><strong>No</strong></td><td>—</td></tr>
+          <tr><td>Commercial information</td><td><strong>No</strong></td><td>—</td></tr>
+          <tr><td>Biometric information</td><td><strong>No</strong></td><td>—</td></tr>
+          <tr><td>Sensitive personal information</td><td><strong>No</strong></td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 9. Children's Privacy ─── -->
+  <section id="s9">
+    <h2 class="section-title"><span class="num">9</span> Children's Privacy</h2>
+    <p>
+      The Extension does not target children and does not knowingly collect personal information from
+      individuals under the age of 13 (or under 16 for EU residents under GDPR). If you believe a
+      child has submitted a bug report containing personal information, please contact us at
+      <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a> and we will delete it promptly.
+    </p>
+  </section>
+
+  <!-- ─── 10. International Transfers ─── -->
+  <section id="s10">
+    <h2 class="section-title"><span class="num">10</span> International Data Transfers</h2>
+    <p>
+      The Extension's Cloudflare Worker endpoints are operated by Cloudflare, Inc., a US company.
+      If you are located in the EU/EEA, data from bug reports you submit may be transferred to and
+      processed in the United States. Cloudflare participates in the EU–U.S. Data Privacy Framework
+      and applies Standard Contractual Clauses (SCCs) for EU data transfers. See
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>
+      for details.
+    </p>
+  </section>
+
+  <!-- ─── 11. Data Retention ─── -->
+  <section id="s11">
+    <h2 class="section-title"><span class="num">11</span> Data Retention</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Data</th><th>Retention Period</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Local preferences (<code>chrome.storage.local</code> / <code>sync</code>)</td>
+            <td>Until you uninstall the Extension or clear extension data manually in Chrome settings</td>
+          </tr>
+          <tr>
+            <td>Bug report submissions</td>
+            <td>Retained in the developer's Discord channel until manually deleted; deleted upon your request to <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 12. Changes ─── -->
+  <section id="s12">
+    <h2 class="section-title"><span class="num">12</span> Changes to This Policy</h2>
+    <p>
+      If we make material changes to this Privacy Policy, we will update the "Last Updated" date at
+      the top of this page. For significant changes that affect your rights, we will note the change
+      in the Extension's update release notes on the Chrome Web Store. Continued use of the Extension
+      after the effective date of a revised policy constitutes acceptance of the changes.
+    </p>
+  </section>
+
+  <!-- ─── 13. Contact ─── -->
+  <section id="s13">
+    <h2 class="section-title"><span class="num">13</span> Contact Information</h2>
+    <p>For privacy-related questions, data subject requests, or other concerns:</p>
+    <ul style="padding-left:1.25rem; font-size:0.93rem; line-height:2">
+      <li><strong>Developer:</strong> Bidjex</li>
+      <li><strong>Email:</strong> <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a></li>
+      <li><strong>Privacy Policy URL:</strong> <a href="https://exterminate88.github.io/bidjex/privacy-policy.html">https://exterminate88.github.io/bidjex/privacy-policy.html</a></li>
+    </ul>
+    <p style="margin-top:0.85rem">We aim to respond to all requests within <strong>30 days</strong>.</p>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════════ FOOTER -->
+<footer>
+  <p>AutoReject Cookies &mdash; Privacy Policy &mdash; Version 1.0</p>
+  <p style="margin-top:0.35rem">
+    Questions? <a href="mailto:bidjoexterminate@gmail.com">bidjoexterminate@gmail.com</a>
+  </p>
+</footer>
+
+</body>
+</html>
